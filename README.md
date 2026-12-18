@@ -69,15 +69,6 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 - Reduced manual scheduling effort by 50%.
 - Improved timetable accuracy by 30%.
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Laasya80&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Laasya80&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Laasya80&theme=tokyonight&hide_border=true)
 
 ---
 
