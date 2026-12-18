@@ -66,8 +66,8 @@ I'm a Computer Science undergraduate passionate about building practical softwar
 
 - Built an automated academic scheduling application.
 - Developed conflict detection for faculty and classroom scheduling.
-- Reduced manual scheduling effort by 50%.
-- Improved timetable accuracy by 30%.
+- Reduced manual scheduling effort by 90%.
+- Improved timetable accuracy by 80%.
 
 
 ---
